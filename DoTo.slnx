@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DoTo.API/DoTo.API.csproj" />
+  <Project Path="DoTo.Application/DoTo.Application.csproj" />
+  <Project Path="DoTo.Communication/DoTo.Communication.csproj" />
+</Solution>

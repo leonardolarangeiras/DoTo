@@ -1,0 +1,6 @@
+@DoTo.API_HostAddress = http://localhost:5194
+
+GET {{DoTo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
